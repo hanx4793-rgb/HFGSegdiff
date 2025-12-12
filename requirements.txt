@@ -1,0 +1,14 @@
+einops
+ema_pytorch
+matplotlib
+numpy
+opencv-python
+torch
+torchvision
+thop
+Pillow
+PyYAML
+scikit_image
+scipy
+termcolor
+tqdm
